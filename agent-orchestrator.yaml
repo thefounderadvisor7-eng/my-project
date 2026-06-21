@@ -1,0 +1,18 @@
+$schema: https://raw.githubusercontent.com/ComposioHQ/agent-orchestrator/main/schema/config.schema.json
+port: 3000
+defaults:
+  runtime: process
+  agent: claude-code
+  workspace: worktree
+  notifiers: []
+projects:
+  my-project:
+    name: my-project
+    repo: thefounderadvisor7/my-project
+    path: C:\Users\Lenovo\my-project
+    defaultBranch: .invalid
+    sessionPrefix: mp
+    scm:
+      plugin: github
+    tracker:
+      plugin: github
